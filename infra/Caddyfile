@@ -1,0 +1,11 @@
+
+
+git.shuzhiwan.com.cn {
+	reverse_proxy gitea:3000
+	encode gzip
+	
+	log {
+		output stdout
+		format console
+	}
+}
